@@ -1,0 +1,1 @@
+MAPBOX_API_TOKEN = 'pk.eyJ1IjoiZGJhbGFuaSIsImEiOiJjaml6M3BvN2cwMzBnM3BxZThuNnhncHdzIn0.ntFhploRP48b6vB1K1svyQ'
