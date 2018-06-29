@@ -25,7 +25,7 @@ app.layout = html.Div([
                 ),
         ],
         layout=go.Layout(
-            title='Water Consumption of AO vs Rest',
+            title='Water Consumption of Aggressively Organic vs In Ground (Based on the number of systems sold)',
             showlegend=True,
             legend=go.Legend(
                 x=0,
