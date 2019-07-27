@@ -18,7 +18,7 @@ httplib2==0.11.3
 idna==2.7
 ipython-genutils==0.2.0
 itsdangerous==0.24
-Jinja2==2.10
+Jinja2>=2.10.1
 jsonschema==2.6.0
 jupyter-core==4.4.0
 MarkupSafe==1.0
@@ -30,10 +30,10 @@ pyasn1==0.4.3
 pyasn1-modules==0.2.2
 python-dateutil==2.7.3
 pytz==2018.4
-requests==2.19.1
+requests>=2.20.0
 rsa==3.4.2
 six==1.11.0
 traitlets==4.3.2
 uritemplate==3.0.0
-urllib3==1.23
+urllib3>=1.24.2
 Werkzeug==0.14.1
